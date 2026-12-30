@@ -1,0 +1,16 @@
+.git/
+.github/
+.gitignore
+.assetsignore
+README.md
+wrangler.jsonc
+node_modules/
+package.json
+package-lock.json
+*.zip
+*.keystore
+*.apk
+*.aab
+signing-key-info.txt
+.env*
+.dev.vars*
