@@ -1,13 +1,11 @@
 [
   {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
+    "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
       "package_name": "dev.workers.ls_lastseriesdelivery.khei_loco_officials.twa",
       "sha256_cert_fingerprints": [
-        "80:CB:01:82:5E:A9:91:47:05:C1:8C:4C:A5:39:C9:22:BE:59:FE:CC:35:06:25:65:40:58:75:DC:A0:7B:1C:23"
+        "14:FA:13:81:35:27:9D:79:E9:E6:75:6A:C2:67:FE:8D:58:D2:25:87:FF:C9:32:55:3C:EF:BE:D4:5D:40:B1:32"
       ]
     }
   }
